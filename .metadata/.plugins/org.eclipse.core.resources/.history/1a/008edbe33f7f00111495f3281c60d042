@@ -1,0 +1,12 @@
+package com.example.demo.util;
+
+import jdk.jshell.spi.ExecutionControl.RunException;
+
+public class ResourceNotFoundException extends RunException {
+
+	public ResourceNotFoundException(String resource, String field, int id)
+	{
+		super(String.format("%s with %s : %s is not found", resource,field,id));
+	}
+	
+}
